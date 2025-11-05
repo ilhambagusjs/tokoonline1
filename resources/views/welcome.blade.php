@@ -19,6 +19,10 @@
             </style>
         @endif
     </head>
+    <footer class="text-center text-gray-500 text-sm py-4">
+    Made with ❤️ by <span class="font-semibold text-blue-500">G.131.23.0021 - Muhammad Ilham Bagus Jati Syahputra</span>
+</footer>
+
     <body class="bg-[#FDFDFC] dark:bg-[#0a0a0a] text-[#1b1b18] flex p-6 lg:p-8 items-center lg:justify-center min-h-screen flex-col">
         <header class="w-full lg:max-w-4xl max-w-[335px] text-sm mb-6 not-has-[nav]:hidden">
             @if (Route::has('login'))

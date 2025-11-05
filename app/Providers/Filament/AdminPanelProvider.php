@@ -54,6 +54,8 @@ class AdminPanelProvider extends PanelProvider
             ])
             ->authMiddleware([
                 Authenticate::class,
-            ]);
+            ])
+            // ✅ Tambahkan watermark di footer Filament
+            ->renderHook('panels::footer', fn () => view('components.custom-footer'));
     }
 }
